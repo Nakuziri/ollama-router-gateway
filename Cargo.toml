@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "gateway-core",
+    "gateway-api",
+    "gateway-common",
+]
+resolver = "2"

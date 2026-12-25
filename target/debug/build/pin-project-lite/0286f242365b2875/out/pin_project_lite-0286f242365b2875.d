@@ -1,0 +1,7 @@
+/home/naku/ollama-router-gateway/target/debug/build/pin-project-lite/0286f242365b2875/out/pin_project_lite-0286f242365b2875.d: /home/naku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-lite-0.2.19/src/lib.rs
+
+/home/naku/ollama-router-gateway/target/debug/build/pin-project-lite/0286f242365b2875/out/libpin_project_lite-0286f242365b2875.rlib: /home/naku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-lite-0.2.19/src/lib.rs
+
+/home/naku/ollama-router-gateway/target/debug/build/pin-project-lite/0286f242365b2875/out/libpin_project_lite-0286f242365b2875.rmeta: /home/naku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-lite-0.2.19/src/lib.rs
+
+/home/naku/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-lite-0.2.19/src/lib.rs:

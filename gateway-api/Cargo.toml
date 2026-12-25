@@ -1,0 +1,16 @@
+[package]
+name = "gateway-api"
+version = "0.1.0"
+edition = "2021"
+description = "Axum handlers and network layer"
+
+[dependencies]
+gateway-core = { path = "../gateway-core" }
+gateway-common = { path = "../gateway-common" }
+axum = "0.7"
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
+tower-http = { version = "0.5", features = ["trace"] }
+sysinfo = "0.40.5"
